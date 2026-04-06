@@ -1,0 +1,35 @@
+{
+  "name": "indra-setya/laravel-indo-validator",
+  "description": "Zero-dependency Indonesian data validation, parsing & formatting toolkit for PHP and Laravel (NIK/KTP, NPWP 15/16, Phone & Carrier, Rupiah Terbilang, Postal Code)",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "laravel",
+    "php",
+    "indonesia",
+    "nik",
+    "ktp",
+    "npwp",
+    "rupiah",
+    "terbilang",
+    "validation"
+  ],
+  "authors": [
+    {
+      "name": "Indra Setya Ari Irawan",
+      "email": "irwanblora286@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "IndraSetya\\IndoValidator\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  },
+  "minimum-stability": "stable"
+}
